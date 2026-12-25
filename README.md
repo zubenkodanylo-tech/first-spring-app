@@ -44,11 +44,9 @@ From the project root, start the application on port 8081:
 
 Windows: `.\mvnw.cmd spring-boot:run "-Dspring-boot.run.arguments=--server.port=8081"`
 
-macOS/Linux: `./mvnw spring-boot:run -Dspring-boot.run.arguments=--server.port=8081`
-
 Without the port argument, Spring Boot uses its default port 8080. The links below use port 8081.
 
-To run the tests, use `.\mvnw.cmd test` on Windows or `./mvnw test` on macOS/Linux.
+To run the tests, use `.\mvnw.cmd test` on Windows.
 
 ## Screenshots
 
