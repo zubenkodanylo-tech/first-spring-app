@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Greeting</title>
+</head>
+<body>
+    <h1 th:text="|Hello, ${name}!|">Hello!</h1>
+    <p>Welcome to my first Spring Boot application.</p>
+    <img th:src="@{/images/vistula.png}" alt="Vistula University" width="260">
+</body>
+</html>
