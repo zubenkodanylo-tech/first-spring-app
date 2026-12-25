@@ -82,3 +82,10 @@ The name parameter customizes the greeting displayed by the Thymeleaf template.
 
 Logo source: [Vistula University](https://vistula.edu.pl/en/university/for-the-media).
 
+## Author
+
+**Zubenko Danylo**
+
+- Student ID: 77530
+- Course: Java Programming
+- Assignment: Task 1
