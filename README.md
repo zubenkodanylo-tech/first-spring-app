@@ -40,11 +40,11 @@ GreetingController handles GET requests and passes the name query parameter to t
 
 Requirements: JDK 17. Maven is available through the included Maven Wrapper.
 
-From the project root, start the application on port 8081:
+Run the main class in IntelliJ IDEA or use Maven from the project root:
 
-Windows: `.\mvnw.cmd spring-boot:run "-Dspring-boot.run.arguments=--server.port=8081"`
+Windows: `.\mvnw.cmd spring-boot:run`
 
-Without the port argument, Spring Boot uses its default port 8080. The links below use port 8081.
+Open http://localhost:8081/ in your browser.
 
 To run the tests, use `.\mvnw.cmd test` on Windows.
 
